@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Virtual environments
+.venv/
+backend/.venv/
+.venv-*/
+
+# Local env / secrets
+.env
+backend/.env
+*firebase-adminsdk*.json
+*serviceAccount*.json
+
+# Generated outputs
+backend/outputs/
+
+# VS Code
+.vscode/
